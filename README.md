@@ -11,3 +11,7 @@
 
 3. **imputeBD_cleaned_member.csv**: 
    - Instead of removing rows where the `birthdate` starts with `'0000'`, the median age was imputed for these rows. This approach ensures that no data is lost, and the dataset can be used for further analysis.
+  
+4. **cleaned_restaurant.csv**:
+   - Dropped unnecessary columns
+   - Removed na 
